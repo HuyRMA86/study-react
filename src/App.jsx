@@ -4,6 +4,13 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 
+// test component
+const MyComponent = () => {
+  return (
+    <div>Hala Madrid</div>
+  )
+}
+
 const App = () => {
   const [count, setCount] = useState(0)
 
@@ -17,6 +24,7 @@ const App = () => {
         </div>
         <div>
           <h1>Hello World! Oke</h1>
+          <MyComponent />
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
